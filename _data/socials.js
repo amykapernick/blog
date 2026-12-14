@@ -33,6 +33,11 @@ const socials = [
 		label: 'Mastadon',
 		url: 'https://aus.social/@amys_kapers',
 		icon: 'icons/mastadon'
+	},
+	{
+		label: 'RSS Feed',
+		url: '/feed.xml',
+		icon: 'icons/rss'
 	}
 ]
 
